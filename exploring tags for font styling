@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Formatted Page</title>
+</head>
+<body>
+        <p>This is a paragraph<br>
+        I am going to talk about pandas. Pandas are gentle, bamboo-loving bears that live mainly in the mountains of China. They are known for their black and white fur, playful nature, and calm personality. Even though they are part of the bear family, pandas <em>mostly</em> eat bamboo, which makes up about 99% of their diet. Sadly, pandas are considered a <strong>vulnerable species</strong>, but thanks to conservation efforts, their population is slowly increasing and they’ve become a global symbol of wildlife protection.<p>
+
+        
+</body>
+</html>
